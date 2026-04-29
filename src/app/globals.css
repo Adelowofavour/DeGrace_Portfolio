@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');
+
 :root {
   --bg: #f8f8f5;
   --bg2: #f0efea;
@@ -12,11 +13,11 @@
   --green:  #0d9488;   
 
   --text: #0a0a0a;
-  --muted: #555;
+  --muted: #0a0a0a;
 
- --font-display: 'Plus Jakarta Sans', sans-serif;
-  --font-body: 'Plus Jakarta Sans', sans-serif;
-  --font-mono: 'DM Mono', monospace; 
+  --font-display: 'DM Sans', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
   }
 
 *, *::before, *::after {

@@ -4,9 +4,6 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
-        <p className={styles.logo}>
-          De<span>Grace</span>
-        </p>
         <p className={styles.copy}>
           © {new Date().getFullYear()} Tsado Mana Paul. All rights reserved.
         </p>

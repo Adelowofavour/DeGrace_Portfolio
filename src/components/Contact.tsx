@@ -20,7 +20,7 @@ export default function Contact() {
         </h2>
 
         <p className={styles.sub}>
-          Video, design, or creative direction — reach out and let&apos;s talk.
+          Video, design, or creative direction, reach out and let&apos;s talk.
         </p>
 
         {/* Contact methods */}

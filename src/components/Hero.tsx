@@ -10,13 +10,13 @@ export default function Hero() {
         </p>
 
         <h1 className={styles.heading}>
-          Tsado Mana Paul
-          <br />
-          <em className={styles.aka}>DeGrace</em>
+          Hi, I'm
+          Tsado Mana Paul.
+          
         </h1>
 
         <p className={styles.tagline}>
-          Multidisciplinary creative turning{" "}
+          A multidisciplinary creative turning{" "}
           <span className={styles.highlight}>ideas</span> into powerful visuals
           from expressive art to cinematic video.
         </p>
@@ -45,6 +45,8 @@ export default function Hero() {
           ))}
         </div>
       </div> */}
+
+
     </section>
   );
 }

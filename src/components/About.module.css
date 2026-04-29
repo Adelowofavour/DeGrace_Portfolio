@@ -177,8 +177,30 @@
     grid-template-columns: 1fr;
     gap: 48px;
   }
+  .text {
+      order: 1; 
+    }
 
+    .visual {
+      order: 2; 
+    }
+    
   .imagePlaceholder {
     aspect-ratio: 4/3;
+  }
+  .imageBox {
+    display: none;
+  }
+  .heading {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .text {
+    gap: 14px; 
+  }
+
+  .text p:first-child {
+    margin-bottom: 4px;
   }
 }
