@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');
-
 :root {
   --bg: #f8f8f5;
   --bg2: #f0efea;
@@ -13,7 +12,7 @@
   --green:  #0d9488;   
 
   --text: #0a0a0a;
-  --muted: #0a0a0a;
+  --muted: #555;
 
   --font-display: 'DM Sans', sans-serif;
   --font-body: 'DM Sans', sans-serif;
